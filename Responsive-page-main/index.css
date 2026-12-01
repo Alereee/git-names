@@ -12,6 +12,8 @@
     --small-size: clamp(0.875rem, 0.8rem + 0.2vw, 1rem);
     --space-sm: clamp(0.75rem, 0.65rem + 0.4vw, 1.25rem);
     --space-md: clamp(1.25rem, 0.9rem + 1vw, 2rem);
+    --space-lg: clamp(2rem, 4vw, 3rem);
+    --space-xl: clamp(3rem, 6vw, 5rem);
 }
 
 html {
@@ -268,7 +270,7 @@ input:focus-visible,
     }
 
     .description-price {
-        top: clamp(7rem, 28vh, 14rem);
+        top: clamp(7rem, 18vw, 14rem);
         left: clamp(1rem, 2vw, 2.5rem);
     }
 
@@ -295,7 +297,7 @@ input:focus-visible,
     }
 
     .collections-button {
-        top: clamp(2.5rem, 8vh, 5rem);
+        top: clamp(2.5rem, 6vw, 5rem);
         left: clamp(1rem, 4vw, 2.5rem);
     }
 
@@ -332,7 +334,7 @@ input:focus-visible,
     }
 
     .description-menu-footer {
-        margin-top: 1vh;
+        margin-top: 0.5rem;
     }
 
     .description-tap {
@@ -349,7 +351,7 @@ input:focus-visible,
     }
 
      .description-intro > div  {
-        margin-top: 2vh;
+        margin-top: var(--space-sm);
      }
 
      .collections {
@@ -494,11 +496,11 @@ input:focus-visible,
 
 .description-menu {
     width: min(100%, 22rem);
-    margin-top: 5.37vh;
+    margin-top: var(--space-lg);
 }
 
 .description-menu-footer {
-    margin-bottom: 2.96vh;
+    margin-bottom: var(--space-md);
 }
 .description-title {
     font-size: var(--title-size);
@@ -509,12 +511,12 @@ input:focus-visible,
 }
 
 .description-company, .description-product {
-    margin-bottom: 2.22vh;
+    margin-bottom: var(--space-sm);
 }
 
 
 .description-product, .description-goods {
-    margin-top: 2.22vh;
+    margin-top: var(--space-sm);
 }
 
 .description-menu-line {
@@ -547,7 +549,7 @@ input:focus-visible,
     height: 2px;
 }
 .description-menu-footer-item:not(:first-child) {
-    margin-left: 0.93vh;
+    margin-left: 0.5rem;
 }
 
 
@@ -654,8 +656,8 @@ input:focus-visible,
 /* -------------------- PRODUCTS -------------------- */
 
 .products-container {
-    margin-top: 7.4vh;
-    margin-bottom: 9.26vh;
+    margin-top: var(--space-xl);
+    margin-bottom: var(--space-xl);
     display: flex;
     flex-direction: column;
 }
@@ -671,7 +673,7 @@ input:focus-visible,
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
     gap: clamp(1rem, 2vw, 1.5rem);
-    margin-top: 2.59vh;
+    margin-top: var(--space-md);
     align-items: end;
 }
 
@@ -695,7 +697,7 @@ input:focus-visible,
     font-size: var(--label-size);
     line-height: 1.3;
     position: absolute;
-    bottom: 2.1vh;
+    bottom: 1rem;
     left: 1.25vw;
 }
 
@@ -755,8 +757,8 @@ input:focus-visible,
 }
 
 .collections-all {
-    margin-top: 2.4vh;
-    margin-bottom: 3.5vh;
+    margin-top: var(--space-sm);
+    margin-bottom: var(--space-md);
     display: inline-flex;
     align-items: center;
     min-height: 2.75rem;
@@ -782,7 +784,7 @@ input:focus-visible,
 }
 
 .collections-img-title {
-    top: 7.04vh;
+    top: var(--space-lg);
     left: 4.11vw;
 }
 
@@ -794,15 +796,15 @@ input:focus-visible,
 /* -------------------- GOODS ------------------------ */
 
 .goods {
-    margin-top: 7.4vh;
-    margin-bottom: 7.4vh;
+    margin-top: var(--space-xl);
+    margin-bottom: var(--space-xl);
 }
 .goods-title {
     font-family: 'Gilroy';
     font-weight: 400;
     font-size: var(--section-title-size);
     line-height: 1.2;
-    margin-bottom: 1.85vh;
+    margin-bottom: var(--space-sm);
 }
 
 .goods-items {
@@ -823,14 +825,14 @@ input:focus-visible,
 
 .good-img > img {
     max-height: 10rem;
-    margin: 1.85vh;
+    margin: var(--space-sm);
 }
 
 .good-img > .price-button {
     max-width: none;
 }
 .good-img > span {
-    margin: 1.1vh;
+    margin: 0.5rem;
 }
 
 .good-img {
@@ -844,13 +846,13 @@ input:focus-visible,
     font-weight: 400;
     font-size: var(--label-size);
     line-height: 1.4;
-    margin: 1.85vh;
+    margin: var(--space-sm);
     overflow-wrap: anywhere;
 }
 
 .good-price {
-    margin-left: 1.85vh;
-    margin-bottom: 2.2vh;
+    margin-left: var(--space-sm);
+    margin-bottom: var(--space-sm);
     font-family: 'PT Sans';
 }
 
@@ -882,13 +884,13 @@ input:focus-visible,
     font-weight: 400;
     font-size: var(--section-title-size);
     line-height: 1.2;
-    margin-top: 6.48vh;
-    margin-bottom: 5vh;
+    margin-top: var(--space-xl);
+    margin-bottom: var(--space-lg);
 }
 
 .advantages-items {
     margin: 0 auto;
-    margin-bottom: 7.4vh;
+    margin-bottom: var(--space-xl);
     display: flex;
     justify-content: space-between;
     gap: 2rem;
@@ -919,7 +921,7 @@ input:focus-visible,
     font-weight: 400;
     font-size: var(--label-size);
     line-height: 1.3;
-    margin-top: 2.22vh;
+    margin-top: var(--space-sm);
 }
 
 .advantage-description {
@@ -928,7 +930,7 @@ input:focus-visible,
     font-family: 'PT Sans';
     font-size: var(--small-size);
     line-height: 1.4;
-    margin-top: 1vh;
+    margin-top: 0.5rem;
     color: #7B7B7B;
 }
 
@@ -986,8 +988,8 @@ input:focus-visible,
 }
 
 .orange-footer-wrapper {
-    padding-top: 5.55vh;
-    padding-bottom: 2.22vh;
+    padding-top: var(--space-lg);
+    padding-bottom: var(--space-sm);
 }
 
 .orange-menu-title {
@@ -1000,11 +1002,11 @@ input:focus-visible,
 }
 
 .orange-upper-margin {
-    margin-top: 1.85vh;
+    margin-top: var(--space-sm);
 }
 
 .orange-bottom-margin {
-    margin-bottom: 1.85vh;
+    margin-bottom: var(--space-sm);
 }
 
 .orange-footer-menu-item {
@@ -1043,13 +1045,13 @@ address {
     font-family: 'Roboto';
     align-items: center;
 
-    margin-top: 5.18vh;
+    margin-top: var(--space-lg);
 }
 
 .orange-copyright-developed-by {
     border: 1px solid #494949;
-    padding-top: 0.74vh;
-    padding-bottom: 0.74vh;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
     padding-left: 0.625vw;
     padding-right: 0.625vw;
 }
@@ -1068,8 +1070,8 @@ address {
     display: flex;
     align-items: center;
     min-height: 2.75rem;
-    padding-top: 3.98vh;
-    padding-bottom: 3.98vh;
+    padding-top: var(--space-md);
+    padding-bottom: var(--space-md);
 }
 
 .arrow-up > a > img {
