@@ -177,7 +177,7 @@ input:focus-visible,
 .header-phone {
     margin-left: clamp(0.35rem, 0.8vw, 0.75rem);
     font-family: 'PT Sans';
-    font-size: clamp(0.85rem, 0.75rem + 0.2vw, 1rem);
+    font-size: var(--small-size);
     line-height: 1.25;
 }
 
