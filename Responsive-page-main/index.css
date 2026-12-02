@@ -1050,10 +1050,7 @@ address {
 
 .orange-copyright-developed-by {
     border: 1px solid #494949;
-    padding-top: 0.5rem;
-    padding-bottom: 0.5rem;
-    padding-left: 0.625vw;
-    padding-right: 0.625vw;
+    padding: 0.5rem 0.625rem;
 }
 
 /* ------------------- BOTTOM -------------------- */
