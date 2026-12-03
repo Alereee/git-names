@@ -106,7 +106,7 @@ input:focus-visible,
 }
 
 .wrapper {
-    width: min(1200px, calc(100% - 2rem));
+    width: min(var(--page-max-width), calc(100% - 2rem));
     margin: 0 auto;
 }
 
@@ -875,7 +875,7 @@ input:focus-visible,
     margin: 0 auto;
     display: flex;
     flex-direction: column;
-    width: min(1200px, calc(100% - 2rem));
+    width: min(var(--page-max-width), calc(100% - 2rem));
 }
 
 .advantages-title {
