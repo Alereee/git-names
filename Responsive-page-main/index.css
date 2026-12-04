@@ -8,7 +8,7 @@
     --body-line-height: 1.6;
     --title-size: clamp(2rem, 1.45rem + 2.25vw, 3.5rem);
     --section-title-size: clamp(1.5rem, 1.2rem + 0.9vw, 2rem);
-    --label-size: clamp(0.95rem, 0.82rem + 0.35vw, 1.125rem);
+    --label-size: clamp(1rem, 0.82rem + 0.35vw, 1.125rem);
     --small-size: clamp(1rem, 0.9rem + 0.2vw, 1.125rem);
     --space-sm: clamp(0.75rem, 0.65rem + 0.4vw, 1.25rem);
     --space-md: clamp(1.25rem, 0.9rem + 1vw, 2rem);
