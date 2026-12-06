@@ -28,6 +28,10 @@ if (!(searchStatus instanceof HTMLElement)) {
 searchDisclosure.addEventListener("toggle", () => {
     const isOpen = searchDisclosure.open;
     searchSummary.setAttribute("aria-expanded", String(isOpen));
+    searchSummary.setAttribute(
+        "aria-label",
+        isOpen ? "Закрыть поиск по товарам" : "Открыть поиск по товарам"
+    );
 
     if (isOpen) {
         searchInput.focus();
