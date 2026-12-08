@@ -1076,11 +1076,13 @@ address {
 @font-face {
     font-family: 'Gilroy';
     src: url(content/font/gilroy-regular.ttf);
+    font-display: swap;
 }
 
 @font-face {
     font-family: 'Roboto';
     src: url(content/font/Roboto-Regular.ttf);
+    font-display: swap;
 }
 /*---------------------- COLORS ---------------------- */
 
