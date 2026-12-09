@@ -40,6 +40,8 @@ searchDisclosure.addEventListener("toggle", () => {
 
 searchForm.addEventListener("keydown", (event) => {
     if (event.key === "Escape") {
+        searchInput.value = "";
+        filterSearchResults(false);
         searchDisclosure.open = false;
         searchSummary.focus();
     }
