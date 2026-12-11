@@ -734,7 +734,7 @@ input:focus-visible,
     color: #BEBEBE;
     font-family: 'PT Sans';
     font-size: var(--body-font-size);
-    line-height: 1.6;
+    line-height: var(--body-line-height);
 }
 
 .collections-title {
